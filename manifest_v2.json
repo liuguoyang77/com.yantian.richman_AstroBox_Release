@@ -23,167 +23,167 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb9p": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb10": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb10p": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb11": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmws3": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmws4": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmws4xring": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmws441": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmws5": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmrw5": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmrw5xring": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     },
     "xmrw6": {
-      "version": "1.4.9",
-      "versionCode": 25,
+      "version": "1.4.10",
+      "versionCode": 26,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "1.4.9",
-          "content": "《大富翁免费版》V1.4.9 更新：\n1. 关于/玩法长文页改为定宽换行 + 可滚动，修复右侧裁字\n2. 单人模式 AI 人数选择弹层加固，选中态更清晰\n3. 对局页补 onHide 定时器清理\n4. 补全异常记录"
+          "version": "1.4.10",
+          "content": "《大富翁免费版》V1.4.10 更新：\n1. 改用作者自有 release 证书重新签名，替换原调试证书\n2. 重做资源封面，优化信息流展示"
         }
       ]
     }
